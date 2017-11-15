@@ -1,6 +1,0 @@
-Welcome to the homeautomation wiki!
-The topic of our software development is <span style="color: red">'''decentral homeautomation'''</span>. It means, that there is no master station or control station. We have only two basic types of devices, '''sensors''' and '''actuators'''. The control algorithms are placed at the actuator devices which use information from sensors and other actuators for their decisions.
-<span style="color: red">Sollte in Rot sein.</span>
-
-
-
