@@ -32,6 +32,16 @@ Go to area // Prozessoren, Mikrocontroller, ... and comment out the definition f
 20. Finally we have to load the Ethernet library (for using the shield). Open at upper menu line [Android]-Add a library ... and mark Ethernet.
 21. Now it should work: Compile the program and upload it on Arduino Due. You should get broadcast messages in Your Intranet. The program is waiting for another network member broadcasting "TestTwitter". This is the example application smnTwitter in [homeautomation][apps][SocManNet][examplesAndroid][smnTwitter] (see hint 11.) for Android smartphones and tablets.
 
-Some extra hints for using Eclipse/Sloeber:<br/>
+**Some extra hints for using Eclipse/Sloeber:**<br/>
 If it happens, that You get unexpected syntax errors in the editor, though compiling works without errors, right click on the project node and click [Index]->Rebuild.<br/>
 if it happens, that You get unexpected syntax errors when compiling, though there are no errors shown in editor, right click on the project node and click [Clean Project].
+
+**Some extra hints for using file environment.h**<br/>
+It seems, that You need an extra file environment.h for each processor/board selection with different commenting out of definitions. But if You study the content of environment.h at the beginning, You will find, that there is an alternative usage with the external definition of **smnDEFBYBUILD** and just another, e.g. **smnSLOEDUE**.<br/>
+(Add many other to environment.h according to your needs.)<br/>
+You can make these external definitions extra for each project by:
+1. Click right on the project node and open [Properties].
+2. Select Arduino in the tree (left frame) and then select Compile Options tab in the right frame.
+3. Insert -DsmnDEFBYBUILD -DsmnSLOEDUE in the textbox of [append to C and C++].
+<br/>
+Now Your environment.h will be controlled by these project specific definitions.
